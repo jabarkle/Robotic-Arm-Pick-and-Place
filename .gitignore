@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+conda-meta/
+
+# Logs (keep success, ignore generated ones)
+robot_log_*.txt
+
+# Temp files
+~$*
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Videos (too large for GitHub — linked via Box)
+Videos/
+videos/
