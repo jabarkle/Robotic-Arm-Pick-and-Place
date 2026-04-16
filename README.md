@@ -8,21 +8,21 @@ This project covers the full development cycle of a robotic pick-and-place syste
 ## Demo Videos
 
 ### CoppeliaSim Simulation
-[![CoppeliaSim Demo](https://img.shields.io/badge/▶_Watch-CoppeliaSim_Simulation-blue?style=for-the-badge)](https://cmu.box.com/s/82ba00xyr3v5nreomiwfomsp100u61ns)
+[![CoppeliaSim Demo](https://img.shields.io/badge/▶_Watch-CoppeliaSim_Simulation-blue?style=for-the-badge)](https://youtu.be/iQMxJgB9plU)
 
 > UR5 robot arm simulated in CoppeliaSim EDU — end effector moves from Point A to Point B using Inverse Kinematics.
 
 ---
 
 ### Kinova Gen3 Lite — Live Pick-and-Place
-[![Kinova Success](https://img.shields.io/badge/▶_Watch-Live_Robot_Demo-success?style=for-the-badge)](https://cmu.box.com/s/mwtlgkamichvj1ddf5nwegupm6kanwyf)
+[![Kinova Success](https://img.shields.io/badge/▶_Watch-Live_Robot_Demo-success?style=for-the-badge)](https://youtube.com/shorts/58welD0_W8Y)
 
 > Physical Kinova Gen3 Lite arm picks a 20mm corner bracket from one bin and places it in another, 1 ft away.
 
 ---
 
 ### Terminal Feedback Log — Live Run
-[![Terminal Output](https://img.shields.io/badge/▶_Watch-Terminal_Output-orange?style=for-the-badge)](#)
+[![Terminal Output](https://img.shields.io/badge/▶_Watch-Terminal_Output-orange?style=for-the-badge)](https://youtu.be/Og_woTkeLzM)
 
 > Real-time motor feedback: action events, actual tip position, and position error logged per move.
 
